@@ -1,0 +1,136 @@
+
+<style>
+  .root { max-width: 720px; margin: 0 auto; padding: 2rem 1rem; font-family: var(--font-sans); }
+  .hero { border-left: 3px solid #7F77DD; padding: 0.75rem 1.25rem; margin-bottom: 2rem; }
+  .hero-label { font-size: 11px; font-weight: 500; color: #7F77DD; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 6px; }
+  .hero-title { font-size: 20px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 4px; line-height: 1.4; }
+  .hero-sub { font-size: 13px; color: var(--color-text-secondary); margin: 0; }
+
+  .section { margin-bottom: 2rem; }
+  .section-label { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; color: var(--color-text-tertiary); margin: 0 0 0.75rem; }
+
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: 10px; }
+  .card-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 6px; }
+  .card-body { font-size: 13px; color: var(--color-text-secondary); margin: 0; line-height: 1.7; }
+
+  .badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 10px; border-radius: 999px; margin-bottom: 8px; }
+  .badge-purple { background: #EEEDFE; color: #3C3489; }
+  .badge-coral { background: #FAECE7; color: #712B13; }
+  .badge-teal { background: #E1F5EE; color: #085041; }
+
+  .actions-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 10px; }
+  .action-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 0.9rem 1rem; }
+  .action-num { font-size: 22px; font-weight: 500; color: #AFA9EC; line-height: 1; margin-bottom: 6px; }
+  .action-title { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 4px; }
+  .action-desc { font-size: 12px; color: var(--color-text-secondary); margin: 0; line-height: 1.6; }
+
+  .quote { border-left: 2px solid #9FE1CB; padding: 0.6rem 1rem; margin: 1.5rem 0; }
+  .quote p { font-size: 14px; color: var(--color-text-secondary); margin: 0; line-height: 1.7; font-style: italic; }
+
+  .growth-bar { margin-bottom: 1.25rem; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 12px; color: var(--color-text-secondary); margin-bottom: 5px; }
+  .bar-track { height: 6px; background: var(--color-background-secondary); border-radius: 3px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 3px; }
+
+  .divider { height: 0.5px; background: var(--color-border-tertiary); margin: 2rem 0; }
+  .footer { font-size: 12px; color: var(--color-text-tertiary); text-align: center; padding-top: 0.5rem; }
+</style>
+
+<div class="root">
+  <h2 class="sr-only">感想文の可視化：成長のブレーキとアクションプラン</h2>
+
+  <div class="hero">
+    <p class="hero-label">視聴後レポート</p>
+    <p class="hero-title">「自分自身の『成長のブレーキ』の特定と、<br>その解除に向けた具体的なアクションプラン」</p>
+    <p class="hero-sub">グラフィックデザイナー ／ 入社約1年</p>
+  </div>
+
+  <div class="section">
+    <p class="section-label">特定した成長のブレーキ</p>
+
+    <div class="card">
+      <span class="badge badge-coral">ブレーキ 01</span>
+      <p class="card-title">「無難にまとめてしまう」癖</p>
+      <p class="card-body">「失敗したくない」「修正が増えると期限に間に合わなくなる」という不安から、頭のなかのテンプレートを当てはめて案件をこなしがち。安全な案に寄せることで、新しい表現への挑戦機会を自ら減らしていた。</p>
+    </div>
+
+    <div class="card">
+      <span class="badge badge-coral">ブレーキ 02</span>
+      <p class="card-title">効率・相手優先の過度な意識</p>
+      <p class="card-body">「効率よく終わらせること」「相手の意図を汲み取ること」を優先しすぎるあまり、自分から提案する機会が減少。「意図とずれるかも」という不安からアイデアを積極的に出せていなかった。</p>
+    </div>
+
+    <div class="quote">
+      <p>デザインは課題を解決するための手段であり、より良い表現や提案を考えるべき——とわかっていながら、行動が伴っていなかった。</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <p class="section-label">自分の現在地</p>
+
+    <div class="growth-bar">
+      <div class="bar-label"><span>提案力（キャッチコピー・意見）</span><span>成長中</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:62%; background:#7F77DD;"></div></div>
+    </div>
+    <div class="growth-bar">
+      <div class="bar-label"><span>挑戦・攻めた案の提示</span><span>課題あり</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:35%; background:#D85A30;"></div></div>
+    </div>
+    <div class="growth-bar">
+      <div class="bar-label"><span>フィードバックの活用</span><span>意識改善余地あり</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:48%; background:#1D9E75;"></div></div>
+    </div>
+    <div class="growth-bar">
+      <div class="bar-label"><span>インプット量（デザイン・AI活用）</span><span>増やしたい</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:42%; background:#AFA9EC;"></div></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <p class="section-label">具体的なアクションプラン</p>
+    <div class="actions-grid">
+      <div class="action-card">
+        <div class="action-num">01</div>
+        <p class="action-title">「攻めた案」を必ず1本つくる</p>
+        <p class="action-desc">全案件で最低1案、新しい表現・アイデアを盛り込んだ案を提出。試行錯誤が引き出しを増やす。</p>
+      </div>
+      <div class="action-card">
+        <div class="action-num">02</div>
+        <p class="action-title">フィードバックを学びに変える</p>
+        <p class="action-desc">「どこを直すか」→「なぜその修正が必要か」に意識をシフト。背景理解で提案の質を向上。</p>
+      </div>
+      <div class="action-card">
+        <div class="action-num">03</div>
+        <p class="action-title">業務外でアウトプットを継続</p>
+        <p class="action-desc">短時間デザイン練習やテーマ制作を小さく継続。失敗も含めた量が発見につながる。</p>
+      </div>
+      <div class="action-card">
+        <div class="action-num">04</div>
+        <p class="action-title">AIとインプットを積極活用</p>
+        <p class="action-desc">GeminiなどのAIを業務に取り入れ、最新デザインや技術をインプット量ごと拡大する。</p>
+      </div>
+      <div class="action-card">
+        <div class="action-num">05</div>
+        <p class="action-title">週次ふりかえり</p>
+        <p class="action-desc">「挑戦できたか」「無難にまとめた場面はどこか」を週ごとに整理し、変化を可視化する。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <p class="section-label">今後のビジョン</p>
+    <div class="card">
+      <span class="badge badge-teal">デザイナー3年目へ</span>
+      <p class="card-title">ハンターサイト目線 × 一般ユーザー目線を両立</p>
+      <p class="card-body">プロモーション部のデザイナーとして、グリッドデザイン・レイアウトへの意識を高めながら、ユーザーの気持ちを一番に汲み取れるプロを目指す。安全策ではなく、課題解決のためのより良い表現を提案し続ける。</p>
+    </div>
+  </div>
+
+  <div class="footer">感想文 可視化レポート</div>
+</div>
